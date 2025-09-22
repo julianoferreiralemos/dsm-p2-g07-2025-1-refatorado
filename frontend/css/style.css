@@ -1,0 +1,118 @@
+/* General Styles */
+* {
+    margin: 0;
+}
+
+@font-face {
+    font-family: 'monts';
+    src: url('../imagens/Montserrat/static/Montserrat-Bold.ttf');
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'monts', sans-serif;
+    background-image: url('../imagens/1581284747397.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    color: rgb(0, 136, 255);
+    height: 100vh;
+}
+
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    padding: 5px;
+    color: aliceblue;
+}
+
+a:hover {
+    color: rgba(255, 148, 8, 0.795);
+}
+
+.button {
+    height: 36px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border: 1px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    padding: 0 12px;
+    cursor: pointer;
+}
+
+.button.primary {
+    background: rgb(255, 148, 8);
+    border-color: rgb(255,148,8);
+    color: #111;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.logo-img {
+    height: 50px;
+    width: auto;
+}
+
+footer {
+    text-align: center;
+}
+
+/* Custom Select Component */
+.custom-select {
+    position: relative;
+    width: 100%;
+    max-width: 200px;
+    font-family: 'monts', sans-serif;
+    color: #fff;
+    font-size: 14px;
+    z-index: 10;
+}
+
+.custom-select .selected,
+.custom-select .options {
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.2);
+    background: rgba(255,255,255,0.08);
+    transition: all 0.2s ease-in-out;
+}
+
+.custom-select .selected {
+    padding: 8px 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.custom-select .selected:hover {
+    background: rgba(255,255,255,0.15);
+}
+
+.custom-select .options {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    width: 100%;
+    display: none;
+    z-index: 1000;
+    padding: 8px 0;
+}
+
+.custom-select .options div {
+    padding: 8px 12px;
+    cursor: pointer;
+    transition: background 0.2s ease-in-out;
+}
+
+.custom-select .options div:hover {
+    background: rgba(255,255,255,0.15);
+}

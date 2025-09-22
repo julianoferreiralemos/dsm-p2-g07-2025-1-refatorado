@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ai ta cheio?</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <header>
+        <div class="topbar">
+            <div class="brand">
+                <div class="logo">
+                    <img src="imagens/logo-ai-ta-cheio.png" alt="Logo Ai Tá Cheio" class="logo-img">
+                </div>
+                <strong>Ai Tá Cheio?</strong>
+            </div>
+            
+            <div class="searchbar">
+                <input type="text" id="searchInput" placeholder="Buscar academias, bairros...">
+                <button id="searchBtn" class="button primary">Buscar</button>
+                <form>
+                    <div class="custom-select" data-name="networkFilter">
+                        <div class="selected">Todas redes</div>
+                        <div class="options">
+                            <div data-value="">Todas redes</div>
+                            <div data-value="SmartFit">SmartFit</div>
+                            <div data-value="Xprime">Xprime</div>
+                            <div data-value="Skyfit">Skyfit</div>
+                            <div data-value="Evoque Academia">Evoque Academia</div>
+                            <div data-value="Bluefit">Bluefit</div>
+                            <div data-value="Selfit">Selfit</div>
+                            <div data-value="Viva em Forma">Viva em Forma</div>
+                        </div>
+                        <input type="hidden" name="networkFilter" value="">
+                    </div>
+                </form>
+            </div>
+            
+            <nav class="nav-links" id="navLinks">
+                <a href="login.html" id="loginLink">Login</a>
+                <a href="signup.html" id="signupLink">Cadastro</a>
+                <a href="profile.html" id="profileLink" style="display: none;">Perfil</a>
+                <button id="logoutBtn" class="logout-btn" style="display: none;">Sair</button>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <h1 id="hour"></h1>
+            <p id="Welcome"></p>
+        </section>
+        <section id="gymsGrid" class="grid"></section>
+    </main>
+    <footer>
+        <p>Made by me</p>
+    </footer>
+    <script src="js/script.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

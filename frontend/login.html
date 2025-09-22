@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/auth.css">
+    <title>Login</title>
+</head>
+<body>
+    <main class="auth-wrapper">
+        <div class="auth-top-controls">
+            <div class="auth-brand">
+                <div class="logo">
+                    <img src="imagens/logo-ai-ta-cheio.png" alt="Logo Ai Tá Cheio" class="logo-img">
+                </div>
+                <strong>Ai Tá Cheio?</strong>
+            </div>
+            <nav class="auth-nav"><a href="index.html">Home</a></nav>
+        </div>
+        <section class="auth-card">
+            <h1 class="auth-title">Login</h1>
+            <form id="loginForm" class="auth-form" autocomplete="on">
+                <label class="field">
+                    <span>CPF</span>
+                    <input type="text" id="loginCpf" placeholder="000.000.000-00" required>
+                </label>
+                <label class="field">
+                    <span>Password</span>
+                    <input type="password" id="loginPassword" placeholder="Sua senha" required>
+                </label>
+                <button type="submit" class="button primary block">Acessar</button>
+            </form>
+            <p class="auth-hint">Não tem conta? <a href="signup.html">Cadastre-se</a></p>
+        </section>
+    </main>
+
+    <script src="js/login.js"></script>
+</body>
+</html>
